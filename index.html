@@ -6,6 +6,7 @@
     <meta name="description" content="SpaceNest creates stylish storage furniture for beautiful, organised homes.">
     <title>SpaceNest | Smart Storage. Beautiful Living.</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header class="site-header">
@@ -15,7 +16,7 @@
                 <span>SpaceNest</span>
             </a>
 
-            <div class="nav-links">
+            <div class="nav-links" id="nav-links">
                 <a href="#home">Home</a>
                 <a href="#products">Products</a>
                 <a href="#about">About</a>
@@ -23,6 +24,13 @@
             </div>
 
             <a class="nav-button" href="#products">Explore Collection</a>
+
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu"
+                    aria-expanded="false" aria-controls="nav-links">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
         </nav>
     </header>
 
